@@ -1,0 +1,2 @@
+# Este proyecto utiliza únicamente librerías de la biblioteca estándar de Python (como tkinter).
+# No se requieren instalaciones de librerías de terceros por el momento.
